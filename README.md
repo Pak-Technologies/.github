@@ -1,118 +1,207 @@
 
 <div align="center">
 
-# PAK TECHNOLOGIES
+<img src="../assets/logo.png" width="160" alt="Pak Technologies">
 
-### Engineering Beyond Boundaries.
+# P A K &nbsp; T E C H N O L O G I E S
 
-Building the next generation of software, systems, and digital technologies.
+**ENGINEERING BEYOND BOUNDARIES**
 
-![Organization](https://img.shields.io/badge/Organization-Pak%20Technologies-0078D4?style=for-the-badge)
-![Country](https://img.shields.io/badge/Origin-Pakistan-01411C?style=for-the-badge)
-![Development](https://img.shields.io/badge/Development-Active-00C853?style=for-the-badge)
+`EST. 2026` &nbsp; / &nbsp; `PAKISTAN` &nbsp; / &nbsp; `INDEPENDENT ENGINEERING`
 
-</div>
+<br>
 
----
+### We don't just build software.
+### We build foundations.
 
-## About Us
+An independent technology initiative exploring the future of computing,
+software infrastructure, and digital independence.
 
-Pak Technologies is an independent software development initiative focused on building innovative, efficient, and accessible digital technologies.
+<br>
 
-Our vision is to create an interconnected technology ecosystem spanning operating systems, programming languages, developer tools, communication platforms, and artificial intelligence.
-
-We believe technology should empower people, encourage innovation, and provide developers with the freedom to build without unnecessary boundaries.
-
-## Our Mission
-
-- Build reliable, efficient, and accessible software.
-- Develop independent software technologies.
-- Encourage open-source innovation and collaboration.
-- Create powerful tools for developers and everyday users.
-- Contribute to the global technology community.
-
----
-
-## Our Technology Ecosystem
-
-| Project | Description | Status |
-| :--- | :--- | :--- |
-| **PakOS** | Debian-based operating system with a custom desktop experience. | In Development |
-| **PAK** | Rust-based package manager and repository ecosystem. | Experimental |
-| **Pak Code** | Independent programming language and developer ecosystem. | In Development |
-| **Pak Messanger** | Digital communication platform. | In Development |
-| **NeuralForge** | Artificial intelligence research and experimentation. | Research |
-
----
-
-## Technology Stack
-
-<div align="center">
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[Engineering Portfolio](#01--engineering-portfolio) ·
+[Philosophy](#02--engineering-philosophy) ·
+[Research](#03--research--development) ·
+[Collaboration](#04--collaboration)
 
 </div>
 
-## Our Core Principles
+---
 
-- **Innovation** — Exploring new possibilities through engineering.
-- **Performance** — Building efficient and lightweight software.
-- **Security** — Designing with privacy and security in mind.
-- **Accessibility** — Making technology available to more people.
-- **Independence** — Encouraging freedom, flexibility, and creativity.
-- **Transparency** — Supporting responsible and collaborative development.
+## 01 / Engineering Portfolio
+
+Our projects are designed around a shared vision: an interconnected ecosystem of independent software technologies.
+
+<table>
+<tr>
+<td width="50%">
+
+<sub>SYSTEMS ENGINEERING / 001</sub>
+
+### PakOS
+
+**The computing foundation.**
+
+A Debian-based operating system exploring a custom desktop experience, integrated software management, and efficient computing.
+
+`ACTIVE DEVELOPMENT`
+
+</td>
+<td width="50%">
+
+<sub>INFRASTRUCTURE / 002</sub>
+
+### PAK
+
+**Software distribution, reimagined.**
+
+A Rust-based package management system with repository infrastructure and cryptographic package verification.
+
+`EXPERIMENTAL`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+<sub>LANGUAGE ENGINEERING / 003</sub>
+
+### Pak Code
+
+**A language for new possibilities.**
+
+An independent programming language project exploring expressive syntax, extensibility, and developer productivity.
+
+`ACTIVE DEVELOPMENT`
+
+</td>
+<td width="50%">
+
+<sub>COMMUNICATION / 004</sub>
+
+### Pak Messanger
+
+**Technology that connects.**
+
+A communication platform focused on accessibility, privacy, and a unified messaging experience.
+
+`ACTIVE DEVELOPMENT`
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+<sub>ARTIFICIAL INTELLIGENCE / 005</sub>
+
+### NeuralForge
+
+**Exploring machine intelligence.**
+
+An experimental research initiative investigating artificial intelligence, learning architectures, and intelligent software systems.
+
+`RESEARCH & EXPERIMENTATION`
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Research & Development
+## 02 / Engineering Philosophy
 
-Our development interests include:
+> Technology should expand possibilities, not impose unnecessary limitations.
 
-- Operating systems and system programming
-- Package management and software distribution
-- Programming language design
-- Desktop environments and graphical interfaces
-- Artificial intelligence and automation
-- Secure communication technologies
-- Developer tools and software infrastructure
-
-## Open Source & Contributions
-
-We welcome constructive feedback, bug reports, feature suggestions, and contributions.
-
-Please review the documentation and contribution guidelines of each individual repository before contributing.
-
-Software licensing is defined separately within each project.
-
----
-
-## Organization
-
-| Information | Details |
+| Principle | Commitment |
 | :--- | :--- |
-| Name | Pak Technologies |
+| **01 — Independence** | Build technologies that give users and developers greater control. |
+| **02 — Performance** | Treat efficiency as an engineering requirement, not an afterthought. |
+| **03 — Reliability** | Prioritize maintainability, correctness, and responsible development. |
+| **04 — Security** | Consider privacy and security throughout the engineering process. |
+| **05 — Innovation** | Explore unconventional ideas through practical experimentation. |
+
+---
+
+## 03 / Research & Development
+
+Our engineering interests span multiple layers of modern computing.
+
+```text
+PAK TECHNOLOGIES
+│
+├── Systems Engineering
+│   ├── Operating Systems
+│   ├── Desktop Environments
+│   └── System Utilities
+│
+├── Software Infrastructure
+│   ├── Package Management
+│   ├── Repository Architecture
+│   └── Software Distribution
+│
+├── Developer Technologies
+│   ├── Programming Languages
+│   ├── Interpreters & Compilers
+│   └── Development Tools
+│
+├── Digital Communication
+│   ├── Messaging Platforms
+│   └── Privacy & Security
+│
+└── Artificial Intelligence
+    ├── Machine Learning
+    └── Experimental Architectures
+```
+
+### Engineering Environment
+
+**Primary Language** — Rust
+
+**Supporting Technologies** — Python, PHP, JavaScript
+
+**Systems Foundation** — Linux, Debian
+
+**Development Infrastructure** — Git, GitHub
+
+---
+
+## 04 / Collaboration
+
+Pak Technologies supports constructive collaboration, technical exploration, and responsible software development.
+
+Developers, researchers, and technology enthusiasts are welcome to explore our public projects, report issues, propose improvements, and contribute where applicable.
+
+Each project maintains its own development lifecycle, documentation, and licensing terms.
+
+---
+
+## 05 / Organization Identity
+
+| | |
+| :--- | :--- |
+| Organization | Pak Technologies |
 | Founder | Ahad Mehmood |
 | Established | 2026 |
 | Origin | Pakistan |
-| Focus | Software Engineering & Technology |
-| GitHub | [Pak-Technologies](https://github.com/Pak-Technologies) |
+| Classification | Independent Technology Initiative |
+| Primary Focus | Software & Systems Engineering |
 
 ---
 
 <div align="center">
 
-### Imagine. Engineer. Innovate.
+<sub>INDEPENDENT THINKING. PURPOSEFUL ENGINEERING.</sub>
 
-**PAK TECHNOLOGIES**
+<br>
 
-*Engineering Beyond Boundaries.*
+### THE FUTURE IS BUILT, NOT WAITED FOR.
 
-Copyright © 2026 Pak Technologies.
+**P A K &nbsp; T E C H N O L O G I E S**
+
+Engineering Beyond Boundaries.
+
+<br>
+
+<sub>© 2026 Pak Technologies. Project-specific licenses apply.</sub>
 
 </div>
