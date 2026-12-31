@@ -4,7 +4,7 @@
 
 Our goal at **Pak Technologies** is simple. Write a program in **Pak Code**, distribute it with **PAK** and run it on **PakOS**, all on an everyday laptop.
 
-[Explore Pak Code](https://pakcodes.com/) · [Read the interpreter source](https://github.com/opffhere99R/pakcode) · [Browse our repositories](https://github.com/orgs/Pak-Technologies/repositories)
+[Explore Pak Code](https://pakcodes.com/) · [Pak Code v1.0.0](https://github.com/opffhere99R/pakcode/releases/tag/Pak_Code_v1.0.0) · [VS Code extension](https://github.com/ahadmehmood/pakcode-extension) · [Browse our repositories](https://github.com/orgs/Pak-Technologies/repositories)
 
 ![Five projects at Pak Technologies](assets/ecosystem.svg)
 
@@ -31,8 +31,11 @@ We're building a Debian 13 live system with a custom GTK desktop. The first prev
 
 ## Build with us
 
+[Join the welcome discussion](https://github.com/orgs/Pak-Technologies/discussions/1) or [ask a question](https://github.com/orgs/Pak-Technologies/discussions/categories/q-a).
+
 Found a bug? Open an issue in the relevant [public repository](https://github.com/orgs/Pak-Technologies/repositories) with your OS, the project version and the smallest example that reproduces it.
 
 Founded by **Ahad Mehmood** in 2026.
 
 ![Pak Technologies · Engineered in Pakistan](assets/footer.svg)
+
