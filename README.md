@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="../assets/logo.png" width="160" alt="Pak Technologies">
+<img src="/assets/logo.png" width="160" alt="Pak Technologies">
 
 # P A K &nbsp; T E C H N O L O G I E S
 
